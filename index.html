@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A student reference page for the TCP/IP protocol suite.">
+  <title>TCP/IP Protocol Suite | Simple Webserver</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">EXERCISE 01 · SIMPLE WEBSERVER</p>
+      <h1>TCP/IP Protocol Suite</h1>
+      <p class="intro">A quick guide to the layers and protocols that move data across the internet.</p>
+      <div class="student-card" aria-label="Student details">
+        <div><span class="student-label">NAME</span><strong>Ganesh Kumaran R.T.</strong></div>
+        <div><span class="student-label">REGISTER NUMBER</span><strong>YOUR REGISTER NUMBER</strong></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section-heading" aria-labelledby="layers-title">
+      <div>
+        <p class="eyebrow accent">NETWORKING BASICS</p>
+        <h2 id="layers-title">Four layers, one connected system</h2>
+      </div>
+      <p>Each layer has a focused job. Together they move application data between devices.</p>
+    </section>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th scope="col">Layer</th><th scope="col">Purpose</th><th scope="col">Example protocols</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row"><span class="layer-number">04</span><span>Application</span></th>
+            <td>Provides network services that applications use to exchange information.</td>
+            <td><span class="tag">HTTP / HTTPS</span><span class="tag">DNS</span><span class="tag">SMTP</span><span class="tag">FTP</span><span class="tag">SSH</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="layer-number">03</span><span>Transport</span></th>
+            <td>Moves data between processes and manages delivery between endpoints.</td>
+            <td><span class="tag">TCP</span><span class="tag">UDP</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="layer-number">02</span><span>Internet</span></th>
+            <td>Addresses and routes packets across connected networks.</td>
+            <td><span class="tag">IPv4 / IPv6</span><span class="tag">ICMP</span><span class="tag">IPsec</span></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="layer-number">01</span><span>Network Access</span></th>
+            <td>Carries frames over the local physical or wireless network.</td>
+            <td><span class="tag">Ethernet</span><span class="tag">Wi‑Fi</span><span class="tag">ARP</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <section class="note" aria-label="How the layers work together">
+      <span class="note-mark" aria-hidden="true">↕</span>
+      <p><strong>How they work together</strong><br>Data travels down the layers on the sending device, crosses the network, then travels up the layers on the receiving device.</p>
+    </section>
+  </main>
+
+  <footer><span>Ex 01 · Fundamentals of Web Application Development</span><span>Served locally at 127.0.0.1:8000</span></footer>
+</body>
+</html>
